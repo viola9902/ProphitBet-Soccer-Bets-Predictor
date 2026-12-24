@@ -5,7 +5,7 @@
 # Desktop GUI, charts, and embedded tuning dashboard
 
 # Dataframes, numerical routines, Feather storage, and Excel export
-numpy==1.26.4
+numpy==2.3.3
 pandas==3.0.5
 pyarrow==25.0.1
 scipy==1.17.1
